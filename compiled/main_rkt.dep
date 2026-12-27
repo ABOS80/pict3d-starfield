@@ -1,0 +1,1 @@
+("9.3" ta6le ("b4b3c2b8c59b76ef95030a1b333c175be45f4443" . "449e5640fdf51dda67f172ed78f399f5f1f0daa2") (collects #"pict3d-starfield" #"starfield.rkt") (collects #"racket" #"main.rkt") (collects #"racket" #"runtime-config.rkt") (indirect collects #"typed-racket" #"rep" #"type-rep.rkt"))
